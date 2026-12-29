@@ -30,7 +30,22 @@
 
 *A lightweight Python-based network reconnaissance toolkit built for security researchers, penetration testers, and Red Team practitioners.*
 
-[Overview](#overview) · [Features](#features) · [Modules](#modules) · [Installation](#installation) · [Usage](#usage) · [Project Structure](#project-structure) · [Architecture](#architecture) · [Legal Disclaimer](#legal-disclaimer)
+<p align="center">
+  <a href="#overview">Overview</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#modules">Modules</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#project-structure">Project Structure</a> ·
+  <a href="#architecture">Architecture</a>
+</p>
+
+<p align="center">
+  <a href="#testing">Testing</a> ·
+  <a href="#contributing">Contributing</a> ·
+  <a href="#license">License</a> ·
+  <a href="#legal-disclaimer">Legal Disclaimer</a>
+</p>
 
 </div>
 
@@ -317,34 +332,35 @@ NetReco/
 NetReco follows a modular architecture where each reconnaissance capability is implemented independently.
 
 ```text
-                   ┌─────────────────────────┐
-                   │       USER / CLI        │
-                   │        netreco          │
-                   └────────────┬────────────┘
-                                │
-                   ┌────────────▼────────────┐
-                   │       MAIN CLI          │
-                   │        main.py          │
-                   └────────────┬────────────┘
-                                │
-         ┌──────────────┬───────┼────────┬──────────────┐
-         │              │       │        │              │
-         ▼              ▼       ▼        ▼              ▼
-     ┌───────┐      ┌───────┐ ┌──────┐ ┌───────┐   ┌──────────┐
-     │  DNS  │      │Domain │ │Sub-  │ │  IP   │   │   Port   │
-     │Module │      │Module │ │domain│ │Module │   │ Scanner  │
-     └───┬───┘      └───┬───┘ └──┬───┘ └───┬───┘   └────┬─────┘
-         │              │        │         │            │
-         ▼              ▼        ▼         ▼            ▼
-      DNS Data      Domain    Passive   IP Data       Nmap
-                    Data      Sources   Sources      Results
-         │              │        │         │            │
-         └──────────────┴────────┴─────────┴────────────┘
-                                │
-                   ┌────────────▼────────────┐
-                   │    TERMINAL OUTPUT      │
-                   │      JSON REPORTS       │
-                   └─────────────────────────┘
+                       USER
+                         │
+                         ▼
+              ┌────────────────────┐
+              │     CLI LAYER      │
+              │       Typer        │
+              └─────────┬──────────┘
+                        │
+                        ▼
+              ┌────────────────────┐
+              │   APPLICATION      │
+              │      main.py       │
+              └─────────┬──────────┘
+                        │
+          ┌─────────────┼─────────────┐
+          │             │             │
+          ▼             ▼             ▼
+    ┌──────────┐  ┌──────────┐  ┌──────────┐
+    │   CORE   │  │ MODULES  │  │  OUTPUT  │
+    │  Banner  │  │          │  │   Rich   │
+    └──────────┘  └────┬─────┘  └──────────┘
+                       │
+       ┌───────────────┼────────────────┐
+       │       │       │       │        │
+       ▼       ▼       ▼       ▼        ▼
+      DNS   Domain  Subdomain  IP    Port Scanner
+                                      │
+                                      ▼
+                                  JSON Export
 ```
 
 Each module can be used independently through its corresponding CLI command.
