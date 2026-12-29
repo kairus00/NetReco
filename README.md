@@ -1,12 +1,12 @@
-<div align="center">
-
-```text
+<pre align="center">
  _   _      _   ____
 | \ | | ___| |_|  _ \ ___  ___ ___
 |  \| |/ _ \ __| |_) / _ \/ __/ _ \
-| |\  |  __/ |_|  _ <  __/ (_| (_) |
+| |\  |  __/ |_|  _ &lt;  __/ (_| (_) |
 |_|\_|\___|\__|_| \_\___|\___\___/
-```
+</pre>
+
+<div align="center">
 
 ### Network Reconnaissance Toolkit
 
