@@ -3,7 +3,7 @@
 | \ | | ___| |_|  _ \ ___  ___ ___
 |  \| |/ _ \ __| |_) / _ \/ __/ _ \
 | |\  |  __/ |_|  _ &lt;  __/ (_| (_) |
-|_|\_|\___|\__|_| \_\___|\___\___/
+|_| \_|\___|\__|_| \_\___|\___\___/
 </pre>
 
 <div align="center">
@@ -12,12 +12,21 @@
 
 **Discover. Analyze. Map.**
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![Version](https://img.shields.io/badge/Version-0.1.0-blue?style=flat-square)](https://github.com/kairus00/NetReco)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Linux-lightgrey?style=flat-square)](#installation)
-[![GitHub Stars](https://img.shields.io/github/stars/kairus00/NetReco?style=flat-square&color=gold)](https://github.com/kairus00/NetReco/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/kairus00/NetReco?style=flat-square)](https://github.com/kairus00/NetReco/network/members)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Version-0.1.0-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Platform-Linux-lightgrey?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="https://github.com/kairus00/NetReco/stargazers">
+    <img src="https://img.shields.io/github/stars/kairus00/NetReco?style=flat-square&color=gold">
+  </a>
+  <a href="https://github.com/kairus00/NetReco/network/members">
+    <img src="https://img.shields.io/github/forks/kairus00/NetReco?style=flat-square">
+  </a>
+</p>
 
 *A lightweight Python-based network reconnaissance toolkit built for security researchers, penetration testers, and Red Team practitioners.*
 
