@@ -1,0 +1,29 @@
+{
+    "target": "127.0.0.1",
+    "target_ip": "127.0.0.1",
+    "host_status": "up",
+    "scan_time": "2026-12-28T22:40:21.989262+00:00",
+    "scan_type": "Full TCP scan (1-65535)",
+    "timing": 3,
+    "scanned_ports": 65535,
+    "open_count": 1,
+    "closed_count": 65534,
+    "filtered_count": 0,
+    "other_count": 0,
+    "elapsed_seconds": 7.64,
+    "open_ports": [
+        {
+            "port": 9050,
+            "protocol": "tcp",
+            "state": "open",
+            "service": "tor-socks",
+            "product": "Tor SOCKS proxy",
+            "version": null,
+            "extra_info": null,
+            "tunnel": null
+        }
+    ],
+    "osvex_version": "0.1.0",
+    "nmap_version": "Nmap version 7.98 ( https://nmap.org )",
+    "error": null
+}
